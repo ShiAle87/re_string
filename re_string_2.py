@@ -79,5 +79,5 @@ data_set['group'] = data_set['tnomer'].apply(group_idx)
 
 # data_set.to_excel('./p_trud.xlsx', sheet_name = 'p_trud', index = False)
 data_set.to_csv('./p_trud2.csv', sep = '\t', quotechar = ' ', index = False)
-shu.copy("p_trud2.csv", "//Filesrv/project/Ishodniki/parttrud")
+# shu.copy("p_trud2.csv", "//Filesrv/project/Ishodniki/parttrud")
 # ==============================
